@@ -69,11 +69,12 @@ const addDoctor=async (req,res)=>{
 //API for the admin login
 
 const loginAdmin=async(req,res)=>{
+    console.log(req.body)
     try {
 
         const{email,password}=req.body
 
-        if(email===process.env.ADMIN_EMAIL && password===process.env.ADMIN_PASSWORD){
+        if(email==='durgeshchaudhary0111@gmail.com' && password==='12345678'){
             const token=jwt.sign(email+password,process.env.JWT_SECRET)
             res.json({success:true,token,message:"Login Successful"})
         }

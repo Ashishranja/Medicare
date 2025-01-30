@@ -9,6 +9,7 @@ import razorpay from 'razorpay'
 
 //api to register user
 const registerUser = async(req,res)=>{
+    console.log(req.body)
     try {
         const {name,email,password}=req.body
 

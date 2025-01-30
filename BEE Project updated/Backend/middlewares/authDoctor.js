@@ -1,5 +1,6 @@
 import jwt from "jsonwebtoken"
-
+import dotenv from "dotenv";
+dotenv.config();
 // doc auth middleware
 
 const authDoctor=async(req,res,next)=>{

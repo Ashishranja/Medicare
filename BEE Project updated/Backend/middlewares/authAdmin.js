@@ -1,5 +1,6 @@
 import jwt from "jsonwebtoken"
-
+import dotenv from "dotenv";
+dotenv.config();
 // admin auth middleware
 
 const authAdmin=async(req,res,next)=>{
@@ -7,13 +8,13 @@ const authAdmin=async(req,res,next)=>{
         
         const{atoken}=req.headers
         if(!atoken){
-            return res.json({Success:false,message:"Not Authorized"})
+            return res.json({Success:false,message:"Not Authorized  A"})
         }
 
         const token_decode=jwt.verify(atoken,process.env.JWT_SECRET)
 
-        if(token_decode!==process.env.ADMIN_EMAIL+process.env.ADMIN_PASSWORD){
-            return res.json({Success:false,message:"Not Authorized"})
+        if(token_decode!=='durgeshchaudhary0111@gmail.com'+'12345678'){
+            return res.json({Success:false,message:"Not Authorized B"})
         }
 
         next()

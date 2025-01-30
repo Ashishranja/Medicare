@@ -33,6 +33,7 @@ const doctorList = async(req,res)=>{
 
 //api for doctor login
 const loginDoctor=async(req,res)=>{
+    console.log(req.body)
     try {
         
         const {email,password}=req.body
