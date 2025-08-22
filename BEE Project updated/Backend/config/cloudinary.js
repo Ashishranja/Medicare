@@ -2,9 +2,9 @@ import {v2 as cloudinary} from 'cloudinary'
 
 const connectCloudinary =async ()=>{
     cloudinary.config({
-        cloud_name:process.env.cloud_name,
-        api_key:process.env.api_key,
-        api_secret:process.env.api_secret
+        cloud_name:'di0mgbr4v',
+        api_key:'382372356945669',
+        api_secret:'Mc9iWuUU_ktUlYO5jqGQwobe2vw'
 
     })
 }
